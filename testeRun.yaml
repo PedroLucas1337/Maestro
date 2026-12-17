@@ -1,0 +1,5 @@
+appId: com.qazandoqafood
+---
+- runFlow: sub.yaml
+- tapOn: 
+    id: email

@@ -1,0 +1,6 @@
+appId: com.qazandoqafood
+---
+- launchApp:
+    clearState: true
+- tapOn: 
+    id: password
